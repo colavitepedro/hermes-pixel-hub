@@ -1,0 +1,4 @@
+{
+  "_comentario": "copie para pricing.json e preencha com o preço que você paga, em dólar por milhão de tokens",
+  "exemplo-modelo": {"in": 0.15, "out": 0.60}
+}
